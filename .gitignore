@@ -1,0 +1,8 @@
+*.iso
+*.ISO
+*.zip
+*.zpk
+*.csv
+*.env
+estado_local.*
+__pycache__/

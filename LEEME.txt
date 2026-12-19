@@ -1,0 +1,40 @@
+XENOSAGA EPISODE I – ADAPTACIÓN AL ESPAÑOL PARA PROJECT ZOHAR Versión 1.0 RC3
+
+DESCRIPCIÓN
+
+Adaptación independiente de la traducción española de Jin Kisaragi al port nativo de PC Project Zohar. Recupera 1.507 entradas de texto de la traducción existente para las interfaces y otros textos gestionados por el port.
+
+REQUISITOS
+
+-   Project Zohar.
+-   Una copia compatible de Xenosaga Episode I (USA, SLUS-20469) con la traducción de Jin Kisaragi previamente aplicada.
+-   Tener el juego configurado y funcionando en Project Zohar.
+
+Repositorio del port: https://github.com/OpokXeno/project-zohar
+
+INSTALACIÓN
+
+1.  Descomprime el archivo ZIP en una carpeta de tu elección.
+2.  Abre Project Zohar y accede al apartado Mods.
+3.  Añade la carpeta jin-zohar-1.0-rc3 (la que contiene el archivo mod.toml) mediante el gestor de mods.
+4.  Activa el mod e inicia el juego.
+
+No es necesario modificar manualmente los archivos originales del port. Este mod no sustituye al parche de traducción de PS2: requiere que la traducción original ya esté aplicada a la ISO.
+
+DESINSTALACIÓN
+
+Desactiva el mod desde el gestor de mods de Project Zohar. Si lo deseas, elimina posteriormente la carpeta del mod.
+
+NOTAS
+
+Esta versión es una candidata a lanzamiento (RC3). Pueden quedar textos en inglés, errores de visualización o limitaciones técnicas pendientes de resolver.
+
+CRÉDITOS
+
+Traducción original al español: Jin Kisaragi. Adaptación a Project Zohar: Dogratish. Asistencia técnica: herramientas de inteligencia artificial utilizadas para la extracción, asociación y adaptación de textos. La traducción original también contó con asistencia de IA, según su autor.
+
+Adaptación publicada con la autorización de Jin Kisaragi. Muchas gracias por su trabajo y por permitir la distribución de esta adaptación.
+
+AVISO
+
+Proyecto independiente, no afiliado ni respaldado oficialmente por los desarrolladores de Project Zohar. No incluye el juego original ni imágenes ISO. Todos los derechos sobre el juego pertenecen a sus respectivos titulares.
